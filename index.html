@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>July 2021 Calendar</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .page {
+      width: 750px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    /* Top section: title + mini calendars */
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .top h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    .mini {
+      border: 1px solid #ccc;
+      padding: 5px;
+      background: #fafafa;
+      border-radius: 5px;
+    }
+
+    .mini img {
+      width: 120px;
+      display: block;
+    }
+
+    /* Days header */
+    .days, .calendar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .days div, .calendar div {
+      width: 90px;
+      height: 60px;
+      border: 1px solid #ccc;
+      margin: 3px;
+      padding-top: 10px;
+      box-sizing: border-box;
+      font-weight: bold;
+      text-align: center;
+      border-radius: 4px;
+    }
+
+    .days div {
+      background: #e6e6e6;
+    }
+
+    .empty {
+      background: #f9f9f9;
+      border: none;
+    }
+
+    .sun {
+      background: #2de7ee;
+      color: white;
+    }
+
+    .sat {
+      background: #ee2dff;
+      color: black;
+    }
+
+    .calendar div:hover {
+      background: #6459ff;
+      cursor: pointer;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="top">
+    <div class="mini">
+      <img src="june.jpg" alt="June 2021">
+    </div>
+
+    <h1>JULY 2021</h1>
+
+    <div class="mini">
+      <img src="august.jpg" alt="August 2021">
+    </div>
+  </div>
+
+  <!-- Days header -->
+  <div class="days">
+    <div class="sun">Sun</div>
+    <div>Mon</div>
+    <div>Tue</div>
+    <div>Wed</div>
+    <div>Thu</div>
+    <div>Fri</div>
+    <div class="sat">Sat</div>
+  </div>
+
+  <!-- Calendar dates -->
+  <div class="calendar">
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+    <div class="empty"></div>
+
+    <div>1</div>
+    <div>2</div>
+    <div class="sat">3</div>
+
+    <div class="sun">4</div>
+    <div>5</div>
+    <div>6</div>
+    <div>7</div>
+    <div>8</div>
+    <div>9</div>
+    <div class="sat">10</div>
+
+    <div class="sun">11</div>
+    <div>12</div>
+    <div>13</div>
+    <div>14</div>
+    <div>15</div>
+    <div>16</div>
+    <div class="sat">17</div>
+
+    <div class="sun">18</div>
+    <div>19</div>
+    <div>20</div>
+    <div>21</div>
+    <div>22</div>
+    <div>23</div>
+    <div class="sat">24</div>
+
+    <div class="sun">25</div>
+    <div>26</div>
+    <div>27</div>
+    <div>28</div>
+    <div>29</div>
+    <div>30</div>
+    <div class="sat">31</div>
+  </div>
+
+</div>
+
+</body>
+</html>
